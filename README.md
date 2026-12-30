@@ -10,7 +10,7 @@ Dashboard interativo em HTML, CSS e JavaScript para analisar a concentração ge
 2. Abra `index.html` em um navegador moderno (Chrome, Edge ou Firefox).
 3. Mantenha a conexão com a internet ativa para carregar o Chart.js pelo CDN.
 
-
+Link da pagina criada : https://profkatia.github.io/projeto-porsche--DIo/
 
 ### 1. Quais estados e cidades concentram o maior volume de vendas e faturamento?
 
