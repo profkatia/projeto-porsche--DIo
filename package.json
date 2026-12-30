@@ -1,0 +1,10 @@
+{
+  "name": "porsche-sales-intelligence-dashboard",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Dashboard interativo de vendas, pagamentos e entregas para portfólio de BI.",
+  "scripts": {
+    "test": "node tests/validate-data.mjs",
+    "evidence": "node scripts/capture-evidence.mjs"
+  }
+}
