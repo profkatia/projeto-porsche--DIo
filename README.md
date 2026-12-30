@@ -10,9 +10,7 @@ Dashboard interativo em HTML, CSS e JavaScript para analisar a concentração ge
 2. Abra `index.html` em um navegador moderno (Chrome, Edge ou Firefox).
 3. Mantenha a conexão com a internet ativa para carregar o Chart.js pelo CDN.
 
-Não há etapa de build: o próprio `index.html` contém a estrutura, os estilos, a lógica de filtros e os registros usados pelo dashboard. A imagem panorâmica do cabeçalho está em `assets/porsche-911-hero.webp` e é carregada como arquivo local, para funcionar também no GitHub Pages.
 
-## Perguntas de negócio escolhidas
 
 ### 1. Quais estados e cidades concentram o maior volume de vendas e faturamento?
 
